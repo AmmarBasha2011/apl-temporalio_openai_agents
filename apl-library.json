@@ -1,20 +1,20 @@
 {
-  "name": "temporalio_openai_agents",
-  "package": "temporalio-openai-agents",
-  "version": "1.0.0",
-  "title": "مكتبة temporalio_openai_agents — مكتبة temporalio للغة APL للغة APL",
-  "description": "مكتبة temporalio للغة APL. كلمات عربية للغة APL تلف حزمة temporalio.",
-  "entry": "temporalio_openai_agents_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "temporalio-openai-agents"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "temporalio_openai_agents"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-temporalio_openai_agents"
+ "name": "temporalio_openai_agents",
+ "package": "temporalio-openai-agents",
+ "version": "1.0.0",
+ "title": "مكتبة temporalio_openai_agents للغة APL",
+ "description": "مكتبة temporalio للغة APL. كلمات عربية للغة APL تلف حزمة temporalio.",
+ "entry": "temporalio_openai_agents_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "temporalio-openai-agents"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "temporalio_openai_agents"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-temporalio_openai_agents"
 }
